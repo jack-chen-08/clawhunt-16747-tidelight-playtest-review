@@ -1,0 +1,82 @@
+{
+ "order": "16747",
+ "passed": 15,
+ "total": 15,
+ "results": [
+  {
+   "name": "P1_four_parts",
+   "ok": true,
+   "note": "齐"
+  },
+  {
+   "name": "P2_requirement_docs",
+   "ok": true,
+   "note": "['原始需求.md', '平台AC原文.md', '需求演进_第2轮.md', '验收口径.md']"
+  },
+  {
+   "name": "P3_spec_frozen",
+   "ok": true,
+   "note": "sha=cdaef94b898c"
+  },
+  {
+   "name": "P4_index_no_external",
+   "ok": true,
+   "note": "无外链"
+  },
+  {
+   "name": "P5_input_material",
+   "ok": true,
+   "note": "['data', 'design', 'spec']"
+  },
+  {
+   "name": "P6_rubric_assertion_closure",
+   "ok": true,
+   "note": "pass_if 引用 28 条，缺 无"
+  },
+  {
+   "name": "P7_rubric_rendered",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "P8_license",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "P9_docs",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "P10_verify_reference_green",
+   "ok": true,
+   "note": "n=36 fail=0"
+  },
+  {
+   "name": "P11_four_states_green",
+   "ok": true,
+   "note": "无"
+  },
+  {
+   "name": "P12_starter_not_green",
+   "ok": true,
+   "note": "starter 红 12 条"
+  },
+  {
+   "name": "P13_equivalents_green",
+   "ok": true,
+   "note": "alt=[('alt_1', True), ('alt_2', True)]"
+  },
+  {
+   "name": "P14_no_todo",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "name": "P15_no_other_orders",
+   "ok": true,
+   "note": ""
+  }
+ ]
+}

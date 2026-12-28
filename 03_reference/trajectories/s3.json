@@ -1,0 +1,85 @@
+{
+ "scene": "s3",
+ "sceneName": "连吃光点",
+ "version": "v0.3.0",
+ "seed": 42,
+ "framePerTurn": 12,
+ "steps": [
+  {
+   "turn": 1,
+   "frame": 12,
+   "action": "U",
+   "player": [
+    2,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 0,
+   "status": "playing",
+   "hash": "f4fa672b"
+  },
+  {
+   "turn": 2,
+   "frame": 24,
+   "action": "R",
+   "player": [
+    3,
+    4
+   ],
+   "moved": true,
+   "collected": "l4",
+   "score": 2,
+   "status": "playing",
+   "hash": "430b67ab"
+  },
+  {
+   "turn": 3,
+   "frame": 36,
+   "action": "R",
+   "player": [
+    4,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "playing",
+   "hash": "e9492c19"
+  },
+  {
+   "turn": 4,
+   "frame": 48,
+   "action": "D",
+   "player": [
+    4,
+    5
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "playing",
+   "hash": "aa8a09a3"
+  },
+  {
+   "turn": 5,
+   "frame": 60,
+   "action": "D",
+   "player": [
+    4,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "lost",
+   "hash": "3728c76b"
+  }
+ ],
+ "final": {
+  "hash": "3728c76b",
+  "score": 2,
+  "status": "lost",
+  "turn": 5
+ }
+}

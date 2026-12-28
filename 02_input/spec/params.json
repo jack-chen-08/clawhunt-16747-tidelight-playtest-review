@@ -1,0 +1,113 @@
+{
+  "schema": "playtest-game/1",
+  "title": "潮汐灯塔",
+  "canvas": {
+    "w": 800,
+    "h": 480
+  },
+  "grid": {
+    "cols": 12,
+    "rows": 8,
+    "cell": 40,
+    "ox": 40,
+    "oy": 60
+  },
+  "start": [
+    2,
+    5
+  ],
+  "framePerTurn": 12,
+  "rng": {
+    "m": 65537,
+    "a": 75,
+    "c": 74,
+    "seed": 42
+  },
+  "palette": {
+    "bg": "#0b1f2a",
+    "grid": "#123243",
+    "panel": "#0f2c3a",
+    "player": "#fbbf24",
+    "light": "#38bdf8",
+    "lightDone": "#475569",
+    "hazard": "#ef4444",
+    "bar": "#22c55e",
+    "text": "#e2e8f0",
+    "lost": "#7f1d1d"
+  },
+  "versions": [
+    {
+      "id": "v0.1.0",
+      "name": "首版",
+      "turnLimit": 20,
+      "lights": 6,
+      "hazards": 2,
+      "lightValue": 1,
+      "seed": 42
+    },
+    {
+      "id": "v0.2.0",
+      "name": "补生成去重",
+      "turnLimit": 24,
+      "lights": 8,
+      "hazards": 3,
+      "lightValue": 1,
+      "seed": 42
+    },
+    {
+      "id": "v0.3.0",
+      "name": "光点双倍分",
+      "turnLimit": 28,
+      "lights": 9,
+      "hazards": 4,
+      "lightValue": 2,
+      "seed": 42
+    }
+  ],
+  "defaultVersion": "v0.1.0",
+  "scenes": [
+    {
+      "id": "s1",
+      "name": "初次游玩",
+      "version": "v0.1.0",
+      "actions": [
+        "U",
+        "R",
+        "D",
+        "D",
+        "R",
+        "R",
+        "L",
+        "D"
+      ]
+    },
+    {
+      "id": "s2",
+      "name": "贴边回家",
+      "version": "v0.2.0",
+      "actions": [
+        "U",
+        "R",
+        "R",
+        "R",
+        "D",
+        "R",
+        "D",
+        "R",
+        "U"
+      ]
+    },
+    {
+      "id": "s3",
+      "name": "连吃光点",
+      "version": "v0.3.0",
+      "actions": [
+        "U",
+        "R",
+        "R",
+        "D",
+        "D"
+      ]
+    }
+  ]
+}

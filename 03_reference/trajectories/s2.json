@@ -1,0 +1,141 @@
+{
+ "scene": "s2",
+ "sceneName": "贴边回家",
+ "version": "v0.2.0",
+ "seed": 42,
+ "framePerTurn": 12,
+ "steps": [
+  {
+   "turn": 1,
+   "frame": 12,
+   "action": "U",
+   "player": [
+    2,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 0,
+   "status": "playing",
+   "hash": "c79bab0e"
+  },
+  {
+   "turn": 2,
+   "frame": 24,
+   "action": "R",
+   "player": [
+    3,
+    4
+   ],
+   "moved": true,
+   "collected": "l4",
+   "score": 1,
+   "status": "playing",
+   "hash": "f9d4f309"
+  },
+  {
+   "turn": 3,
+   "frame": 36,
+   "action": "R",
+   "player": [
+    4,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "4d3d759b"
+  },
+  {
+   "turn": 4,
+   "frame": 48,
+   "action": "R",
+   "player": [
+    5,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "eb688f89"
+  },
+  {
+   "turn": 5,
+   "frame": 60,
+   "action": "D",
+   "player": [
+    5,
+    5
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "e622ece9"
+  },
+  {
+   "turn": 6,
+   "frame": 72,
+   "action": "R",
+   "player": [
+    6,
+    5
+   ],
+   "moved": true,
+   "collected": "l3",
+   "score": 2,
+   "status": "playing",
+   "hash": "97aa7121"
+  },
+  {
+   "turn": 7,
+   "frame": 84,
+   "action": "D",
+   "player": [
+    6,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "playing",
+   "hash": "3a3c8583"
+  },
+  {
+   "turn": 8,
+   "frame": 96,
+   "action": "R",
+   "player": [
+    7,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "playing",
+   "hash": "ea51e67d"
+  },
+  {
+   "turn": 9,
+   "frame": 108,
+   "action": "U",
+   "player": [
+    7,
+    5
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 2,
+   "status": "playing",
+   "hash": "f84bd9df"
+  }
+ ],
+ "final": {
+  "hash": "f84bd9df",
+  "score": 2,
+  "status": "playing",
+  "turn": 9
+ }
+}

@@ -1,0 +1,79 @@
+{
+  "reviewer": "试玩组A（3 人盲测：2 新手 + 1 老玩家）",
+  "date": "2026-12-28",
+  "rating": {"overall": 3.5, "fun": 4, "clarity": 3, "difficulty": 3},
+  "summary": "规则一眼能懂、光点与礁石的辨识度高；短局节奏偏松（20 回合上限远超实际 5–9 回合的游玩长度），失败结算与连吃奖励缺少反馈，建议 v0.4 补上。",
+  "issues": [
+    {
+      "id": "B-01",
+      "title": "短局 8 回合结束后状态仍为 playing，玩家不知道已结束",
+      "severity": "major",
+      "version": "v0.1.0",
+      "scene": "s1",
+      "turnFrom": 1,
+      "turnTo": 8,
+      "observed": "s1 走完 8 步后 status=playing，回合 8/20",
+      "expected": "短局应给出 ended（或提示再走）",
+      "repro": ["U", "R", "D", "D", "R", "R", "L", "D"],
+      "check": {"turn": 8, "field": "status", "observed": "playing", "expected": "ended"}
+    },
+    {
+      "id": "B-02",
+      "title": "首次吃光点没有首吃奖励，新手不知道要吃",
+      "severity": "minor",
+      "version": "v0.1.0",
+      "scene": "s1",
+      "turnFrom": 2,
+      "turnTo": 2,
+      "observed": "第 2 回合吃到 l4，score=1",
+      "expected": "首吃给 2 分更醒目",
+      "repro": ["U", "R"],
+      "check": {"turn": 2, "field": "score", "observed": 1, "expected": 2}
+    },
+    {
+      "id": "B-03",
+      "title": "v0.2.0 连续吃到第二个光点没有连吃加成",
+      "severity": "minor",
+      "version": "v0.2.0",
+      "scene": "s2",
+      "turnFrom": 1,
+      "turnTo": 6,
+      "observed": "第 6 回合吃到 l3 后累计 score=2（两枚各 1 分）",
+      "expected": "连吃应额外 +1 即 score=3",
+      "repro": ["U", "R", "R", "R", "D", "R"],
+      "check": {"turn": 6, "field": "score", "observed": 2, "expected": 3}
+    },
+    {
+      "id": "B-04",
+      "title": "撞礁失败后已得分不清空，分数带进结算很误导",
+      "severity": "major",
+      "version": "v0.3.0",
+      "scene": "s3",
+      "turnFrom": 4,
+      "turnTo": 5,
+      "observed": "第 5 回合踩 (4,6) 礁石 status=lost，score 仍为 2",
+      "expected": "失败应清零（score=0）",
+      "repro": ["U", "R", "R", "D", "D"],
+      "check": {"turn": 5, "field": "score", "observed": 2, "expected": 0}
+    },
+    {
+      "id": "B-05",
+      "title": "撞礁那一步也计入回合，回放时对不上步数",
+      "severity": "minor",
+      "version": "v0.3.0",
+      "scene": "s3",
+      "turnFrom": 4,
+      "turnTo": 5,
+      "observed": "第 5 步撞礁后 turn=5",
+      "expected": "失败步不计入回合（turn=4）",
+      "repro": ["U", "R", "R", "D", "D"],
+      "check": {"turn": 5, "field": "turn", "observed": 5, "expected": 4}
+    }
+  ],
+  "supply": {
+    "this_package": {"versions": 3, "scenes": 3, "trajectories": 3, "issues": 5, "reviews": 1},
+    "same_class_available": 36,
+    "cadence_per_week": 8,
+    "unit": "组（1 版本 × 1 场景 × 1 轨迹 × 1 评审）"
+  }
+}

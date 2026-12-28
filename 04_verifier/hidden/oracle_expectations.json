@@ -1,0 +1,859 @@
+{
+ "specSha256": "cdaef94b898c9e49218b0d95715fbc471f39107bd3e8e4e94b179bea1690bd49",
+ "versions": {
+  "v0.1.0": {
+   "turnLimit": 20,
+   "lights": 6,
+   "hazards": 2,
+   "lightValue": 1,
+   "seed": 42
+  },
+  "v0.2.0": {
+   "turnLimit": 24,
+   "lights": 8,
+   "hazards": 3,
+   "lightValue": 1,
+   "seed": 42
+  },
+  "v0.3.0": {
+   "turnLimit": 28,
+   "lights": 9,
+   "hazards": 4,
+   "lightValue": 2,
+   "seed": 42
+  }
+ },
+ "scenes": {
+  "s1": {
+   "version": "v0.1.0",
+   "actions": [
+    "U",
+    "R",
+    "D",
+    "D",
+    "R",
+    "R",
+    "L",
+    "D"
+   ]
+  },
+  "s2": {
+   "version": "v0.2.0",
+   "actions": [
+    "U",
+    "R",
+    "R",
+    "R",
+    "D",
+    "R",
+    "D",
+    "R",
+    "U"
+   ]
+  },
+  "s3": {
+   "version": "v0.3.0",
+   "actions": [
+    "U",
+    "R",
+    "R",
+    "D",
+    "D"
+   ]
+  }
+ },
+ "trajectories": {
+  "s1": {
+   "scene": "s1",
+   "sceneName": "初次游玩",
+   "version": "v0.1.0",
+   "seed": 42,
+   "framePerTurn": 12,
+   "steps": [
+    {
+     "turn": 1,
+     "frame": 12,
+     "action": "U",
+     "player": [
+      2,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "f3aa54fd"
+    },
+    {
+     "turn": 2,
+     "frame": 24,
+     "action": "R",
+     "player": [
+      3,
+      4
+     ],
+     "moved": true,
+     "collected": "l4",
+     "score": 1,
+     "status": "playing",
+     "hash": "ac6116a2"
+    },
+    {
+     "turn": 3,
+     "frame": 36,
+     "action": "D",
+     "player": [
+      3,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "e32b304a"
+    },
+    {
+     "turn": 4,
+     "frame": 48,
+     "action": "D",
+     "player": [
+      3,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "01c16fb6"
+    },
+    {
+     "turn": 5,
+     "frame": 60,
+     "action": "R",
+     "player": [
+      4,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "86e8a96c"
+    },
+    {
+     "turn": 6,
+     "frame": 72,
+     "action": "R",
+     "player": [
+      5,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "46f69502"
+    },
+    {
+     "turn": 7,
+     "frame": 84,
+     "action": "L",
+     "player": [
+      4,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "bf008e92"
+    },
+    {
+     "turn": 8,
+     "frame": 96,
+     "action": "D",
+     "player": [
+      4,
+      7
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "4b4afd40"
+    }
+   ],
+   "final": {
+    "hash": "4b4afd40",
+    "score": 1,
+    "status": "playing",
+    "turn": 8
+   }
+  },
+  "s2": {
+   "scene": "s2",
+   "sceneName": "贴边回家",
+   "version": "v0.2.0",
+   "seed": 42,
+   "framePerTurn": 12,
+   "steps": [
+    {
+     "turn": 1,
+     "frame": 12,
+     "action": "U",
+     "player": [
+      2,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "c79bab0e"
+    },
+    {
+     "turn": 2,
+     "frame": 24,
+     "action": "R",
+     "player": [
+      3,
+      4
+     ],
+     "moved": true,
+     "collected": "l4",
+     "score": 1,
+     "status": "playing",
+     "hash": "f9d4f309"
+    },
+    {
+     "turn": 3,
+     "frame": 36,
+     "action": "R",
+     "player": [
+      4,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "4d3d759b"
+    },
+    {
+     "turn": 4,
+     "frame": 48,
+     "action": "R",
+     "player": [
+      5,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "eb688f89"
+    },
+    {
+     "turn": 5,
+     "frame": 60,
+     "action": "D",
+     "player": [
+      5,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 1,
+     "status": "playing",
+     "hash": "e622ece9"
+    },
+    {
+     "turn": 6,
+     "frame": 72,
+     "action": "R",
+     "player": [
+      6,
+      5
+     ],
+     "moved": true,
+     "collected": "l3",
+     "score": 2,
+     "status": "playing",
+     "hash": "97aa7121"
+    },
+    {
+     "turn": 7,
+     "frame": 84,
+     "action": "D",
+     "player": [
+      6,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "playing",
+     "hash": "3a3c8583"
+    },
+    {
+     "turn": 8,
+     "frame": 96,
+     "action": "R",
+     "player": [
+      7,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "playing",
+     "hash": "ea51e67d"
+    },
+    {
+     "turn": 9,
+     "frame": 108,
+     "action": "U",
+     "player": [
+      7,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "playing",
+     "hash": "f84bd9df"
+    }
+   ],
+   "final": {
+    "hash": "f84bd9df",
+    "score": 2,
+    "status": "playing",
+    "turn": 9
+   }
+  },
+  "s3": {
+   "scene": "s3",
+   "sceneName": "连吃光点",
+   "version": "v0.3.0",
+   "seed": 42,
+   "framePerTurn": 12,
+   "steps": [
+    {
+     "turn": 1,
+     "frame": 12,
+     "action": "U",
+     "player": [
+      2,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "f4fa672b"
+    },
+    {
+     "turn": 2,
+     "frame": 24,
+     "action": "R",
+     "player": [
+      3,
+      4
+     ],
+     "moved": true,
+     "collected": "l4",
+     "score": 2,
+     "status": "playing",
+     "hash": "430b67ab"
+    },
+    {
+     "turn": 3,
+     "frame": 36,
+     "action": "R",
+     "player": [
+      4,
+      4
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "playing",
+     "hash": "e9492c19"
+    },
+    {
+     "turn": 4,
+     "frame": 48,
+     "action": "D",
+     "player": [
+      4,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "playing",
+     "hash": "aa8a09a3"
+    },
+    {
+     "turn": 5,
+     "frame": 60,
+     "action": "D",
+     "player": [
+      4,
+      6
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 2,
+     "status": "lost",
+     "hash": "3728c76b"
+    }
+   ],
+   "final": {
+    "hash": "3728c76b",
+    "score": 2,
+    "status": "lost",
+    "turn": 5
+   }
+  }
+ },
+ "objects": {
+  "v0.1.0": [
+   {
+    "id": "l1",
+    "kind": "light",
+    "x": 8,
+    "y": 7,
+    "taken": false
+   },
+   {
+    "id": "l2",
+    "kind": "light",
+    "x": 8,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "l3",
+    "kind": "light",
+    "x": 6,
+    "y": 5,
+    "taken": false
+   },
+   {
+    "id": "l4",
+    "kind": "light",
+    "x": 3,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "l5",
+    "kind": "light",
+    "x": 5,
+    "y": 1,
+    "taken": false
+   },
+   {
+    "id": "l6",
+    "kind": "light",
+    "x": 11,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "h1",
+    "kind": "hazard",
+    "x": 7,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "h2",
+    "kind": "hazard",
+    "x": 9,
+    "y": 0,
+    "taken": false
+   }
+  ],
+  "v0.2.0": [
+   {
+    "id": "l1",
+    "kind": "light",
+    "x": 8,
+    "y": 7,
+    "taken": false
+   },
+   {
+    "id": "l2",
+    "kind": "light",
+    "x": 8,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "l3",
+    "kind": "light",
+    "x": 6,
+    "y": 5,
+    "taken": false
+   },
+   {
+    "id": "l4",
+    "kind": "light",
+    "x": 3,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "l5",
+    "kind": "light",
+    "x": 5,
+    "y": 1,
+    "taken": false
+   },
+   {
+    "id": "l6",
+    "kind": "light",
+    "x": 11,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "l7",
+    "kind": "light",
+    "x": 7,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "l8",
+    "kind": "light",
+    "x": 9,
+    "y": 0,
+    "taken": false
+   },
+   {
+    "id": "h1",
+    "kind": "hazard",
+    "x": 0,
+    "y": 0,
+    "taken": false
+   },
+   {
+    "id": "h2",
+    "kind": "hazard",
+    "x": 4,
+    "y": 7,
+    "taken": false
+   },
+   {
+    "id": "h3",
+    "kind": "hazard",
+    "x": 6,
+    "y": 0,
+    "taken": false
+   }
+  ],
+  "v0.3.0": [
+   {
+    "id": "l1",
+    "kind": "light",
+    "x": 8,
+    "y": 7,
+    "taken": false
+   },
+   {
+    "id": "l2",
+    "kind": "light",
+    "x": 8,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "l3",
+    "kind": "light",
+    "x": 6,
+    "y": 5,
+    "taken": false
+   },
+   {
+    "id": "l4",
+    "kind": "light",
+    "x": 3,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "l5",
+    "kind": "light",
+    "x": 5,
+    "y": 1,
+    "taken": false
+   },
+   {
+    "id": "l6",
+    "kind": "light",
+    "x": 11,
+    "y": 4,
+    "taken": false
+   },
+   {
+    "id": "l7",
+    "kind": "light",
+    "x": 7,
+    "y": 3,
+    "taken": false
+   },
+   {
+    "id": "l8",
+    "kind": "light",
+    "x": 9,
+    "y": 0,
+    "taken": false
+   },
+   {
+    "id": "l9",
+    "kind": "light",
+    "x": 0,
+    "y": 0,
+    "taken": false
+   },
+   {
+    "id": "h1",
+    "kind": "hazard",
+    "x": 4,
+    "y": 7,
+    "taken": false
+   },
+   {
+    "id": "h2",
+    "kind": "hazard",
+    "x": 6,
+    "y": 0,
+    "taken": false
+   },
+   {
+    "id": "h3",
+    "kind": "hazard",
+    "x": 4,
+    "y": 6,
+    "taken": false
+   },
+   {
+    "id": "h4",
+    "kind": "hazard",
+    "x": 1,
+    "y": 3,
+    "taken": false
+   }
+  ]
+ },
+ "probes": [
+  {
+   "version": "v0.1.0",
+   "kind": "player",
+   "xy": [
+    140,
+    280
+   ]
+  },
+  {
+   "version": "v0.1.0",
+   "kind": "light",
+   "cell": [
+    8,
+    7
+   ],
+   "xy": [
+    380,
+    360
+   ],
+   "id": "l1"
+  },
+  {
+   "version": "v0.1.0",
+   "kind": "hazard",
+   "cell": [
+    7,
+    3
+   ],
+   "xy": [
+    340,
+    200
+   ],
+   "id": "h1"
+  },
+  {
+   "version": "v0.2.0",
+   "kind": "player",
+   "xy": [
+    140,
+    280
+   ]
+  },
+  {
+   "version": "v0.2.0",
+   "kind": "light",
+   "cell": [
+    8,
+    7
+   ],
+   "xy": [
+    380,
+    360
+   ],
+   "id": "l1"
+  },
+  {
+   "version": "v0.2.0",
+   "kind": "hazard",
+   "cell": [
+    0,
+    0
+   ],
+   "xy": [
+    60,
+    80
+   ],
+   "id": "h1"
+  },
+  {
+   "version": "v0.3.0",
+   "kind": "player",
+   "xy": [
+    140,
+    280
+   ]
+  },
+  {
+   "version": "v0.3.0",
+   "kind": "light",
+   "cell": [
+    8,
+    7
+   ],
+   "xy": [
+    380,
+    360
+   ],
+   "id": "l1"
+  },
+  {
+   "version": "v0.3.0",
+   "kind": "hazard",
+   "cell": [
+    4,
+    7
+   ],
+   "xy": [
+    220,
+    360
+   ],
+   "id": "h1"
+  }
+ ],
+ "framePerTurn": 12,
+ "extra": {
+  "oob": {
+   "results": [
+    {
+     "turn": 1,
+     "frame": 12,
+     "action": "L",
+     "player": [
+      1,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "ca4f2f1b"
+    },
+    {
+     "turn": 2,
+     "frame": 24,
+     "action": "L",
+     "player": [
+      0,
+      5
+     ],
+     "moved": true,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "4e5649fd"
+    },
+    {
+     "turn": 3,
+     "frame": 36,
+     "action": "L",
+     "player": [
+      0,
+      5
+     ],
+     "moved": false,
+     "collected": null,
+     "score": 0,
+     "status": "playing",
+     "hash": "50f4abcc"
+    }
+   ],
+   "final": {
+    "player": [
+     0,
+     5
+    ],
+    "turn": 3,
+    "hash": "50f4abcc"
+   }
+  },
+  "limit20": {
+   "steps": 20,
+   "final": {
+    "turn": 20,
+    "status": "ended",
+    "hash": "15dcc3e4"
+   },
+   "last": {
+    "turn": 20,
+    "frame": 240,
+    "action": "U",
+    "player": [
+     2,
+     0
+    ],
+    "moved": false,
+    "collected": null,
+    "score": 0,
+    "status": "ended",
+    "hash": "15dcc3e4"
+   }
+  },
+  "after_R_v010": {
+   "result": {
+    "turn": 1,
+    "frame": 12,
+    "action": "R",
+    "player": [
+     3,
+     5
+    ],
+    "moved": true,
+    "collected": null,
+    "score": 0,
+    "status": "playing",
+    "hash": "4ecd2dcd"
+   },
+   "hash": "4ecd2dcd"
+  },
+  "bar_width_at_turn": {
+   "8": 192,
+   "20": 480
+  },
+  "s1_turn2_taken": [
+   "l4"
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "scene": "s1",
+ "sceneName": "初次游玩",
+ "version": "v0.1.0",
+ "seed": 42,
+ "framePerTurn": 12,
+ "steps": [
+  {
+   "turn": 1,
+   "frame": 12,
+   "action": "U",
+   "player": [
+    2,
+    4
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 0,
+   "status": "playing",
+   "hash": "f3aa54fd"
+  },
+  {
+   "turn": 2,
+   "frame": 24,
+   "action": "R",
+   "player": [
+    3,
+    4
+   ],
+   "moved": true,
+   "collected": "l4",
+   "score": 1,
+   "status": "playing",
+   "hash": "ac6116a2"
+  },
+  {
+   "turn": 3,
+   "frame": 36,
+   "action": "D",
+   "player": [
+    3,
+    5
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "e32b304a"
+  },
+  {
+   "turn": 4,
+   "frame": 48,
+   "action": "D",
+   "player": [
+    3,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "01c16fb6"
+  },
+  {
+   "turn": 5,
+   "frame": 60,
+   "action": "R",
+   "player": [
+    4,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "86e8a96c"
+  },
+  {
+   "turn": 6,
+   "frame": 72,
+   "action": "R",
+   "player": [
+    5,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "46f69502"
+  },
+  {
+   "turn": 7,
+   "frame": 84,
+   "action": "L",
+   "player": [
+    4,
+    6
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "bf008e92"
+  },
+  {
+   "turn": 8,
+   "frame": 96,
+   "action": "D",
+   "player": [
+    4,
+    7
+   ],
+   "moved": true,
+   "collected": null,
+   "score": 1,
+   "status": "playing",
+   "hash": "4b4afd40"
+  }
+ ],
+ "final": {
+  "hash": "4b4afd40",
+  "score": 1,
+  "status": "playing",
+  "turn": 8
+ }
+}

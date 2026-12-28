@@ -1,0 +1,189 @@
+{
+ "app": "/mnt/c/Users/X/Desktop/clawhunt/中标交付_20261228/16747/03_reference/game",
+ "total": 36,
+ "fail": 0,
+ "failed_ids": [],
+ "all_ok": true,
+ "results": [
+  {
+   "id": "S1_no_network",
+   "ok": true,
+   "detail": "无外链/网络调用"
+  },
+  {
+   "id": "S2_spec_check",
+   "ok": true,
+   "detail": "CHECK PASS: spec.js 与 params.json 一致 sha256=cdaef94b898c9e49"
+  },
+  {
+   "id": "S3_no_other_order_ids",
+   "ok": true,
+   "detail": "无他单号"
+  },
+  {
+   "id": "S4_local_deps_only",
+   "ok": true,
+   "detail": "html 引用 3 条本地文件, js import 3 条本地模块"
+  },
+  {
+   "id": "Q1_spec_frozen",
+   "ok": true,
+   "detail": "specSha256=cdaef94b898c app=cdaef94b898c"
+  },
+  {
+   "id": "G1_license_present",
+   "ok": true,
+   "detail": "05_license 文件 ['LICENSE_CC0.md', 'verify_log.txt', '授权说明.md']"
+  },
+  {
+   "id": "G2_four_parts_present",
+   "ok": true,
+   "detail": "requirement=['原始需求.md', '平台AC原文.md', '需求演进_第2轮.md', '验收口径.md'] rubric.json=True"
+  },
+  {
+   "id": "G3_no_todo_markers",
+   "ok": true,
+   "detail": "无 TODO/FIXME"
+  },
+  {
+   "id": "D1_versions_catalog",
+   "ok": true,
+   "detail": "3 版本 ['v0.1.0', 'v0.2.0', 'v0.3.0']"
+  },
+  {
+   "id": "D2_objects_generation",
+   "ok": true,
+   "detail": "3 版本逐格一致"
+  },
+  {
+   "id": "D3_start_state",
+   "ok": true,
+   "detail": "turn=0 player=[2, 5] score=0"
+  },
+  {
+   "id": "D4_step_and_hash",
+   "ok": true,
+   "detail": "hash=4ecd2dcd 期望 4ecd2dcd"
+  },
+  {
+   "id": "D5_trajectory_three_way",
+   "ok": true,
+   "detail": "3 份 × 磁盘/期望/Lab 一致"
+  },
+  {
+   "id": "D6_trajectory_alignment_rules",
+   "ok": true,
+   "detail": "54 步全部对齐"
+  },
+  {
+   "id": "D7_out_of_bounds_consumes_turn",
+   "ok": true,
+   "detail": "hash=50f4abcc player=[0, 5]"
+  },
+  {
+   "id": "D8_turn_limit_ends_game",
+   "ok": true,
+   "detail": "hash=15dcc3e4 n=20 last=ended"
+  },
+  {
+   "id": "D9_determinism_and_invalid_action",
+   "ok": true,
+   "detail": "['e32b304a', 'e32b304a', 0]"
+  },
+  {
+   "id": "D10_versions_differ",
+   "ok": true,
+   "detail": "{'v0.1.0': 6, 'v0.2.0': 8, 'v0.3.0': 9}"
+  },
+  {
+   "id": "D11_review_located_and_reproducible",
+   "ok": true,
+   "detail": "5 条评审全部定位可复现"
+  },
+  {
+   "id": "F1_arrow_keys_move",
+   "ok": true,
+   "detail": "t=1 p=[3, 5] -> t=2 p=[3, 6]"
+  },
+  {
+   "id": "F2_version_select",
+   "ok": true,
+   "detail": "opts=3 ver=v0.2.0 limit=24"
+  },
+  {
+   "id": "F3_reset_button",
+   "ok": true,
+   "detail": "turn=0"
+  },
+  {
+   "id": "F4_key_r_reset",
+   "ok": true,
+   "detail": "turn=0"
+  },
+  {
+   "id": "F5_load_scene",
+   "ok": true,
+   "detail": "turn=9 score=2 hash=f84bd9df"
+  },
+  {
+   "id": "F6_readout_text",
+   "ok": true,
+   "detail": "版本 v0.2.0 · 回合 9/24 · 得分 2 · 状态 playing"
+  },
+  {
+   "id": "F7_invalid_scene_version_rejected",
+   "ok": true,
+   "detail": "[False, False]"
+  },
+  {
+   "id": "F8_console_clean",
+   "ok": true,
+   "detail": "[]"
+  },
+  {
+   "id": "V1_canvas_geometry_bg",
+   "ok": true,
+   "detail": "geom=[800, 480, '800', '480'] corner=(11.0, 31.0, 42.0)"
+  },
+  {
+   "id": "V2_player_at_start",
+   "ok": true,
+   "detail": "got=(251.0, 191.0, 36.0)"
+  },
+  {
+   "id": "V3_light_pixel",
+   "ok": true,
+   "detail": "xy=[380, 360] got=(56.0, 189.0, 248.0)"
+  },
+  {
+   "id": "V4_hazard_pixel",
+   "ok": true,
+   "detail": "xy=[340, 200] got=(239.0, 68.0, 68.0)"
+  },
+  {
+   "id": "V5_move_repaints_player",
+   "ok": true,
+   "detail": "new=True old=False"
+  },
+  {
+   "id": "V6_taken_light_grey",
+   "ok": true,
+   "detail": "got=(71.0, 85.0, 105.0) want=(71, 85, 105)"
+  },
+  {
+   "id": "V7_turn_progress_bar",
+   "ok": true,
+   "detail": "t0=True bar=True beyond=True"
+  },
+  {
+   "id": "V8_lost_banner",
+   "ok": true,
+   "detail": "lost=True after_reset=True"
+  },
+  {
+   "id": "V9_panel_rect",
+   "ok": true,
+   "detail": "panel=True below=True"
+  }
+ ]
+}

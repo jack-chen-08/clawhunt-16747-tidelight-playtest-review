@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>潮汐灯塔 v0.3.0 · 16747 试玩评审工程</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <canvas id="stage" width="800" height="480" aria-label="潮汐灯塔游戏画面"></canvas>
+    <section class="panel" aria-label="控制">
+      <h1>潮汐灯塔 · 独立中型项目（试玩评审样本）</h1>
+      <div class="row">
+        <label for="version">版本</label>
+        <select id="version" aria-label="选择版本"></select>
+        <button id="reset" type="button">重开</button>
+      </div>
+      <div id="readout" role="status" aria-live="polite">版本 v0.1.0 · 回合 0</div>
+      <p class="hint">方向键移动（每步一回合）· R 重开 · 光点加分 · 踩礁石失败 · 回合耗尽结束</p>
+    </section>
+  </main>
+  <script type="module" src="./app/app.js"></script>
+</body>
+</html>

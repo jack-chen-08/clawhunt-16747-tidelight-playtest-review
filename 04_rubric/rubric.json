@@ -1,0 +1,81 @@
+{
+  "title": "16747 潮汐灯塔 · 试玩评审材料",
+  "scoring": {
+    "scale": "每项 0/1，按「关键项全过 + 总分比例」判读；关键项任一不过即整题不过",
+    "total_items": 10
+  },
+  "groups": [
+    {
+      "id": "Q",
+      "name": "工程与轨迹口径",
+      "why": "试玩评审素材的价值在于「可复算」：版本/生成/回合/哈希任何一处对不上，轨迹就不可信。",
+      "items": [
+        {
+          "id": "Q1",
+          "statement": "3 个版本的规则与生成指纹一致（LCG 逐格一致、版本参数可区分）",
+          "pass_if": "D1_versions_catalog / D2_objects_generation / D10_versions_differ 全过"
+        },
+        {
+          "id": "Q2",
+          "statement": "开局态、单步语义、出界耗回合、回合上限 ended、确定性与非法操作拒绝均正确",
+          "pass_if": "D3_start_state / D4_step_and_hash / D7_out_of_bounds_consumes_turn / D8_turn_limit_ends_game / D9_determinism_and_invalid_action 全过"
+        },
+        {
+          "id": "Q3",
+          "statement": "3 份轨迹「磁盘 = 隐藏期望 = 页面重放」三方一致，且 frame=turn×12、final.hash=末步 hash",
+          "pass_if": "D5_trajectory_three_way / D6_trajectory_alignment_rules 全过"
+        },
+        {
+          "id": "Q4",
+          "statement": "5 条评审均可定位到版本+场景+回合范围，repro 可复现 observed 且与 expected 不同",
+          "pass_if": "D11_review_located_and_reproducible 全过"
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "name": "可操作性",
+      "why": "「工程能运行」不是能打开就算，要能按键玩、能切版本、能重开、能载场景。",
+      "items": [
+        {
+          "id": "F1",
+          "statement": "方向键移动推进回合、重开按钮与 R 键回到回合 0",
+          "pass_if": "F1_arrow_keys_move / F3_reset_button / F4_key_r_reset 全过"
+        },
+        {
+          "id": "F2",
+          "statement": "版本下拉 3 项可切换、loadScene 复放到终态、非法版本/场景被拒",
+          "pass_if": "F2_version_select / F5_load_scene / F7_invalid_scene_version_rejected 全过"
+        },
+        {
+          "id": "F3",
+          "statement": "读数含版本/回合/得分/状态，控制台无错误",
+          "pass_if": "F6_readout_text / F8_console_clean 全过"
+        }
+      ]
+    },
+    {
+      "id": "V",
+      "name": "画面与像素",
+      "why": "轨迹里的「画面」要素要能对上像素，否则画面对齐是空话。",
+      "items": [
+        {
+          "id": "V1",
+          "statement": "800×480 画布与底色正确；起点守灯人、光点、礁石各自像素色正确",
+          "pass_if": "V1_canvas_geometry_bg / V2_player_at_start / V3_light_pixel / V4_hazard_pixel 全过"
+        },
+        {
+          "id": "V2",
+          "statement": "走一步后新格有守灯人旧格清空；吃过的光点变灰",
+          "pass_if": "V5_move_repaints_player / V6_taken_light_grey 全过"
+        },
+        {
+          "id": "V3",
+          "statement": "回合进度条按 480×turn/turnLimit 生长、失败横幅为 lost 色、右侧面板与留白正确",
+          "pass_if": "V7_turn_progress_bar / V8_lost_banner / V9_panel_rect 全过"
+        }
+      ]
+    }
+  ],
+  "critical": ["Q1", "Q3", "Q4"]
+}
